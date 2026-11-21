@@ -115,17 +115,15 @@ která klesne na dno a vytvoří efekt vycházejícího slunce.
 
 ## Electric Iced Tea
 
-- **<span class="unit-ml" data-ml="15">15 ml</span>** bílý rum
-- **<span class="unit-ml" data-ml="15">15 ml</span>** vodka
-- **<span class="unit-ml" data-ml="15">15 ml</span>** suchý gin
-- **<span class="unit-ml" data-ml="15">15 ml</span>** stříbrná tequila
-- **<span class="unit-ml" data-ml="15">15 ml</span>** Blue Curaçao
-
+* **<span class="unit-ml" data-ml="15">15 ml</span>** bílý rum
+* **<span class="unit-ml" data-ml="15">15 ml</span>** vodka
+* **<span class="unit-ml" data-ml="15">15 ml</span>** suchý gin
+* **<span class="unit-ml" data-ml="15">15 ml</span>** stříbrná tequila
+* **<span class="unit-ml" data-ml="15">15 ml</span>** Blue Curaçao
 * **<span class="unit-ml" data-ml="15">15 ml</span>** citronová šťáva
 * **<span class="unit-ml" data-ml="15">15 ml</span>** cukrový sirup
-
-- **<span class="unit-ml" data-ml="30">30 ml</span>** Sprite
-- klínek citronu na ozdobu
+* **<span class="unit-ml" data-ml="30">30 ml</span>** Sprite
+* klínek citronu na ozdobu
 
 **Postup:** Všechny ingredience nalijte do vysoké sklenice (highball) s ledem, promíchejte a ozdobte klínkem citronu.
 
@@ -133,17 +131,15 @@ která klesne na dno a vytvoří efekt vycházejícího slunce.
 
 ## Miami Iced Tea
 
-- **<span class="unit-ml" data-ml="15">15 ml</span>** gin
-- **<span class="unit-ml" data-ml="15">15 ml</span>** vodka
-- **<span class="unit-ml" data-ml="15">15 ml</span>** bílý rum
-- **<span class="unit-ml" data-ml="15">15 ml</span>** Triple Sec
-- **<span class="unit-ml" data-ml="15">15 ml</span>** broskvový likér
-
+* **<span class="unit-ml" data-ml="15">15 ml</span>** gin
+* **<span class="unit-ml" data-ml="15">15 ml</span>** vodka
+* **<span class="unit-ml" data-ml="15">15 ml</span>** bílý rum
+* **<span class="unit-ml" data-ml="15">15 ml</span>** Triple Sec
+* **<span class="unit-ml" data-ml="15">15 ml</span>** broskvový likér
 * **<span class="unit-ml" data-ml="15">15 ml</span>** citronová šťáva
 * **<span class="unit-ml" data-ml="15">15 ml</span>** cukrový sirup
-
-- **<span class="unit-ml" data-ml="30">30 ml</span>** brusinkový džus
-- **<span class="unit-ml" data-ml="30">30 ml</span>** Sprite
+* **<span class="unit-ml" data-ml="30">30 ml</span>** brusinkový džus
+* **<span class="unit-ml" data-ml="30">30 ml</span>** Sprite
 
 **Postup:** Suroviny nalijte do vysoké sklenice (highball) plné ledu, zlehka promíchejte a podávejte.
 
@@ -283,11 +279,11 @@ brusinkový džus a lehce promíchneme pro barevný přechod.
 
 ## Island Girl
 
-- **<span class="unit-ml" data-ml="45">45 ml</span>** kokosový rum
-- **<span class="unit-ml" data-ml="30">30 ml</span>** pomerančový džus
-- **<span class="unit-ml" data-ml="30">30 ml</span>** ananasový džus
-- **<span class="unit-ml" data-ml="60">60 ml</span>** Sprite
-- kolečko pomeranče na ozdobu
+* **<span class="unit-ml" data-ml="45">45 ml</span>** kokosový rum
+* **<span class="unit-ml" data-ml="30">30 ml</span>** pomerančový džus
+* **<span class="unit-ml" data-ml="30">30 ml</span>** ananasový džus
+* **<span class="unit-ml" data-ml="60">60 ml</span>** Sprite
+* kolečko pomeranče na ozdobu
 
 **Postup:** Suroviny navrstvěte do vysoké sklenice (highball) naplněné ledem a ozdobte kolečkem pomeranče.
 
@@ -309,13 +305,13 @@ brusinkový džus a lehce promíchneme pro barevný přechod.
 
 ## Tsunami
 
-- **<span class="unit-ml" data-ml="30">30 ml</span>** vodka
-- **<span class="unit-ml" data-ml="30">30 ml</span>** kokosový rum
-- **<span class="unit-ml" data-ml="30">30 ml</span>** broskvový likér
-- **<span class="unit-ml" data-ml="30">30 ml</span>** Blue Curaçao
-- **<span class="unit-ml" data-ml="120">120 ml</span>** ananasový džus
-- **<span class="unit-ml" data-ml="30">30 ml</span>** citronová šťáva
-- **<span class="unit-ml" data-ml="60">60–90 ml</span>** Sprite
+* **<span class="unit-ml" data-ml="30">30 ml</span>** vodka
+* **<span class="unit-ml" data-ml="30">30 ml</span>** kokosový rum
+* **<span class="unit-ml" data-ml="30">30 ml</span>** broskvový likér
+* **<span class="unit-ml" data-ml="30">30 ml</span>** Blue Curaçao
+* **<span class="unit-ml" data-ml="120">120 ml</span>** ananasový džus
+* **<span class="unit-ml" data-ml="30">30 ml</span>** citronová šťáva
+* **<span class="unit-ml" data-ml="60">60–90 ml</span>** Sprite
 
 **Postup:** Všechny suroviny kromě Sprite dejte do šejkru s ledem a 5–8 sekund důkladně protřepejte. Přelijte do
 půllitrové sklenice (pint) a dolijte Sprite.
