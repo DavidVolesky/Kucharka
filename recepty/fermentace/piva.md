@@ -47,13 +47,15 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 
 **Suroviny:**
 
-* Pale Ale slad 2 000 g
+* Pale Ale slad 2 000 g (8.5 EBC)
 * Pšeničné vločky 500 g
-* Roasted Barley (pražený ječmen) 250g
-* Chmel Fuggles 25 g
-* Chmel Willamette: 20g
-* Kvasinky: SafAle S-04
+* Roasted Barley (pražený ječmen) 250g (1100 EBC)
+* Chmel Fuggles(5.6%): 25 g
+* Chmel Willamette(5.8%): 20g
+* Kvasinky: SafAle S-04 6g
 * **OG:** 1.039
+* **IBU:** 36.7
+* **EBC:** 49.3 
 
 **Postup**
 
