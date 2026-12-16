@@ -77,4 +77,4 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 **Časová osa:**
 * **11.12.2026:** Primární fáze.
 * **16.12.2026:** Cold crush.
-* **x.x.2026:** Lahvování (**FG: 1.x**). Přidán priming sugar (cukr na nasycení) v poměru 5g / 1 l.
+* **17.12.2026:** Lahvování (**FG: 1.018**). Přidán priming sugar (cukr na nasycení) v poměru 5g / 1 l.
