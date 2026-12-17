@@ -116,65 +116,64 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 
 * Plzeňský slad 4 400 g (3.9 EBC)
 * Mnichovský slad 500 g (25 EBC)
-* Melanoidní slad 100g (70 EBC)
+* Melanoidní slad 100 g (70 EBC)
 * Chmel žatecký poloraný červeňák (Saaz) (3.26%): 100 g
 * Chmel Fuggles (6%): 10 g
-* Chmel Willamette (5.8%): 10g
+* Chmel Willamette (5.8%): 10 g
 * Kvasinky: Mangrove Jack's Bohemian Lager Yeast
 * **OG:** X + X (priming sugar)
 * **FG:** X
-* **IBU: 43**
-* **EBC: 11.6**
-* **BU/GU: 0.77**
-* Objem ve fermentroru 20 L
+* **IBU:** 43
+* **EBC:** 11.6
+* **BU/GU:** 0.77
+* **Objem ve fermentoru:** 20 l
 
-**Postup**
+**Postup:**
 
 1. **Příprava:** Na dno 20l hrnce vložit nerezovou mřížku, přes okraj natáhnout a upevnit nylonový pytel. Vodu (15 l)
-   ohřát na 70 °C.
-2. **Hlavní rmutování (64 °C / 60 min):** Vsypat slad, dobře promíchat a držet 64 °C po dobu
-   60 minut (při případném přihřívání vždy míchat, hrnec ideálně zaizolovat).
-5. **Scezování a vyslazování:** Vytáhnout vak s mlátem nad hrnec, nechat vykapat a prolít 1 l horké vody (~75–78 °C),
+   ohřát na 72 °C.
+2. **Hlavní rmutování (64 °C / 60 min):** Vsypat slad, dobře promíchat a držet 64 °C po dobu 60 minut (při případném
+   přihřívání vždy míchat, hrnec ideálně zaizolovat).
+3. **Scezování a vyslazování:** Vytáhnout vak s mlátem nad hrnec, nechat vykapat a prolít 1 l horké vody (~75–78 °C),
    vyždímat.
-6. **Chmelovar (60 min):** Přivést sladinu k mírnému varu (bez pokličky), vsypat chmel Fuggles (10 g), Willamette (10
-   g) a Červeňáka (50g) a vařit 30 minut poté přidat Červeňáka (25g) a vařit 25 minut, poté přidat Červeňáka (25g) a
-   vařit 5 minut.
-7. **Zchlazení a zakvašení:** Co nejrychleji zchladit na 10 °C, případně doředit převařenou a
-   zchlazenou vodou či ledem na cílových 20 litrů. Přelít přes jemné sítko (nebo si dát chmel do sáčku) do
-   fermentoru a zasypat kvasnicemi.
-8. **Kvašení:** Spodní, pří 10°C.
+4. **Chmelovar (60 min):** Přivést sladinu k mírnému varu (bez pokličky), vsypat chmel Fuggles (10 g), Willamette (10 g)
+   a Červeňáka (50 g) a vařit 30 minut. Poté přidat Červeňáka (25 g) a vařit 25 minut, nakonec přidat Červeňáka (25 g) a
+   vařit posledních 5 minut.
+5. **Zchlazení a zakvašení:** Co nejrychleji zchladit na 10 °C, případně doředit převařenou a zchlazenou vodou či ledem
+   na cílových 20 litrů. Přelít přes jemné sítko (nebo si dát chmel do sáčku) do fermentoru a zasypat kvasnicemi.
+6. **Kvašení:** Spodní, při 10 °C.
 
 ---
 
 ## #4 Stout 12° - Černá Vrba
 
-*Vyrobeno ze setu z eshopu piovotéka. Znova a lépe*
+*Vyrobeno ze setu z eshopu Pivotéka. Znova a lépe.*
 
 **Suroviny:**
 
 * Pale Ale slad 2 000 g (8.5 EBC)
 * Pšeničné vločky 500 g
-* Roasted Barley (pražený ječmen) 250g (1100 EBC)
+* Roasted Barley (pražený ječmen) 250 g (1100 EBC)
 * Chmel Fuggles (6%): 15 g
-* Chmel Willamette (5.8%): 10g
-* Kvasinky: SafAle S-04 6g
+* Chmel Willamette (5.8%): 10 g
+* Kvasinky: SafAle S-04 6 g
 * **OG:** X + 1.002 (priming sugar)
 * **FG:** X
-* **IBU: 32**
-* **EBC: 55**
-* **BU/GU: 0.67**
-* Objem ve fermentroru 12 L
+* **IBU:** 32
+* **EBC:** 55
+* **BU/GU:** 0.67
+* **Objem ve fermentoru:** 12 l
 
-**Postup**
+**Postup:**
 
 1. **Příprava:** Na dno 20l hrnce vložit nerezovou mřížku, přes okraj natáhnout a upevnit nylonový pytel. Vodu (15 l)
-   ohřát na 70 °C.
-2. **Hlavní rmutování (64 °C / 70 min):** Vsypat slad, dobře promíchat a držet 64 °C po dobu
-   60 minut (při případném přihřívání vždy míchat, hrnec ideálně zaizolovat).
-5. **Scezování a vyslazování:** Vytáhnout vak s mlátem nad hrnec, nechat vykapat a prolít 1 l horké vody (~75–78 °C),
+   ohřát na 68 °C.
+2. **Hlavní rmutování (64 °C / 60 min):** Vsypat slad, dobře promíchat a držet 64 °C po dobu 60 minut (při případném
+   přihřívání vždy míchat, hrnec ideálně zaizolovat).
+3. **Scezování a vyslazování:** Vytáhnout vak s mlátem nad hrnec, nechat vykapat a prolít 1 l horké vody (~75–78 °C),
    vyždímat.
-6. **Chmelovar (60 min):** Přivést sladinu k mírnému varu (bez pokličky), vsypat a vařit 60 minut.
-7. **Zchlazení a zakvašení:** Co nejrychleji zchladit na 18–22 °C, případně doředit převařenou a
-   zchlazenou vodou či ledem na cílových 12 litrů. Přelít přes jemné sítko (nebo si dát chmel do sáčku) do
-   fermentoru a zasypat kvasnicemi.
-8. **Kvašení:** Svrchní, při pokojové tepolotě.
+4. **Chmelovar (60 min):** Přivést sladinu k mírnému varu (bez pokličky), vsypat chmel Fuggles (15 g) a Willamette (10
+   g) a vařit 60 minut.
+5. **Zchlazení a zakvašení:** Co nejrychleji zchladit na 18–22 °C, případně doředit převařenou a zchlazenou vodou či
+   ledem na cílových 12 litrů. Přelít přes jemné sítko (nebo si dát chmel do sáčku) do fermentoru a zasypat kvasnicemi.
+6. **Kvašení:** Svrchní, při pokojové teplotě.
