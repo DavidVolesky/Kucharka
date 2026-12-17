@@ -41,22 +41,24 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 
 ---
 
-## #2 Stout 12° - Černá Vrba
+## #2 Stout 10° - Černá Vrba
 
-*Vyrobeno ze setu z eshopu piovtéka.*
+*Vyrobeno ze setu z eshopu piovotéka.*
 
 **Suroviny:**
 
 * Pale Ale slad 2 000 g (8.5 EBC)
 * Pšeničné vločky 500 g
 * Roasted Barley (pražený ječmen) 250g (1100 EBC)
-* Chmel Fuggles(6%): 25 g
-* Chmel Willamette(5.8%): 20g
+* Chmel Fuggles (6%): 25 g
+* Chmel Willamette (5.8%): 20g
 * Kvasinky: SafAle S-04 6g
-* **OG:** 1.039 to fix stal se tu takový nešvar v receptu měli jiný kh u chmelů...
-* **IBU:** 36.7 to fix
-* **EBC:** 49.3  to fix
-* to add fermentor volume
+* **OG:** 1.042 + 1.002 (priming sugar)
+* **FG:** 1.018 (3,43% alkoholu, tudíž 10tka)
+* **IBU: 50**
+* **EBC: 47.5**
+* **BU/GU: 1.19**
+* Objem ve fermentroru 15 L
 
 **Postup**
 
@@ -75,6 +77,33 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 8. **Kvašení:** Svrchní, při pokojové tepolotě.
 
 **Časová osa:**
+
 * **11.12.2026:** Primární fáze.
 * **16.12.2026:** Cold crush.
-* **17.12.2026:** Lahvování (**FG: 1.018**). Přidán priming sugar (cukr na nasycení) v poměru 5g / 1 l.
+* **17.12.2026:** Lahvování (**FG: 1.018**). Přidán priming sugar (rozpuštěn v troše horké vody) v poměru 5g / 1 l.
+
+**Poznámky:**
+
+* No stal se tu takový nešvar s receptem, který byl součástí sady, nesedí skoro nic. Takže pro příště je nutné všechno
+  přepočítat a zkontrolovat. Momentálně se mi jeví jako ideální nástroj Brewfather.
+* Technika: Přidávání ječmene nakonec je nejspíše placebo, co jsem se koukal na jiný lidi tak to normálně dělaj
+  najednou.
+  Mash out je taky k ničemu, cílem je aby se zvednutím teploty cukry snáze vyplavily z obilí. Normálně prolít horkou
+  vodou
+  z konvice je efektivnější (Sparging) a pak ten pytel ještě vymačkat přes něco, bude horký. Zachlazení po chmelovaru
+  by šlo urychlit vhozením ledu. Můj hrnec má 20 litrů, ale můžu dělat i víc, když to po chmelovaru doředím. Na kilo
+  sladu
+  se dávají 3 litry vody, takže 5 kilo sladu není problém. Nemá cenu nic převářet a filtrovat, chmelovar to vyřeší,
+  po něm už se to ale musí. Chce to něják vyřešit sítko na chmel, ty granule si sice sedly, ale myslím,
+  že se tu a tam v pěně objeví kus chmelu.
+* Chmel: Takhle chápu že to autorum sady dávalo na papíře smysl... Ale chmel který přišel měl větší kh a hnedka je to
+  bylo moc hořký, teda pokud to má bejt irský stout, pokud je to americký tak je to v pohodě a chuťově (psáno při
+  lahvování) to asi bude regulerně dobrý pivo. Nicméně to prostě chce pokaždé přepočítat podle toho chmelu co příjde,
+  naštěstí je to na těch granulích napsaný, takže tam dát příště míň.
+* OG-FG: Tady je zásadní problém, že nelze říct na jaký hodnotě FG skončí, takže vycházet z kalkulačky a přesný % se
+  člověk dozví až to bude hotový.
+* EBC: Slabý, ale to je tím doředěním místo z 12cti na 15.
+* IBU: 50 je na Irský moc, je to tudíž Americký, akorát desítka.
+* BU/GU: Jo to skoro na ten Americkej i vychází.
+
+---
