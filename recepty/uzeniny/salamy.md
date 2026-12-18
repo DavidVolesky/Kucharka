@@ -64,3 +64,56 @@ dle průměru střeva několik týdnů).
 - <span class="val-calc" data-base="2">2</span> g mletého kmínu
 - <span class="val-calc" data-base="0.5">0.5</span> g mletého hřebíčku
 - <span class="val-calc" data-base="4">4</span> g granulovaného česneku
+- <span class="val-calc" data-base="0.3">0.3</span> g startovací kultury
+
+---
+
+### Herkules
+
+**Složení masa:** cca 29 % hovězí zadní (očištěné od tuku), 35 % vepřová kýta (očištěná od tuku), 35 % vepřové hřbetní
+sádlo.
+
+*Koření a přísady na <span class="val-meat">1</span> kg masa:*
+
+- <span class="val-calc" data-base="18">18</span> g řeznické soli (Praganda)
+- <span class="val-calc" data-base="2.9">2.9</span> g černého mletého pepře
+- <span class="val-calc" data-base="0.3">0.3</span> g drceného kmínu
+- <span class="val-calc" data-base="0.3">0.3</span> g mletého koriandru
+- <span class="val-calc" data-base="1">1</span> g česneku
+- <span class="val-calc" data-base="4">4</span> g cukru moučka
+- <span class="val-calc" data-base="0.3">0.3</span> g startovací kultury
+- <span class="val-calc" data-base="1.6">1.6</span> g dextrózy
+
+---
+
+### Poličan
+
+**Složení masa:** cca 20 % hovězí opracovaný šál zadní, 33 % vepřová kýta (šály), 46 %
+tučné vepřové.
+
+*Koření a přísady na <span class="val-meat">1</span> kg masa:*
+
+- <span class="val-calc" data-base="24.4">18</span> g řeznické soli (Praganda; v zadání 375 g na 15,4 kg)
+- <span class="val-calc" data-base="3.2">3</span> g mletého černého pepře
+- <span class="val-calc" data-base="0.2">0.2</span> g mletého hřebíčku
+- <span class="val-calc" data-base="0.4">0.4</span> g sladké papriky
+- <span class="val-calc" data-base="0.4">0.4</span> g pálivé papriky
+- <span class="val-calc" data-base="1.4">1.4</span> g dextrózy
+- <span class="val-calc" data-base="0.3">0.3</span> g startovací kultury
+- <span class="val-calc" data-base="0.5">0.5</span> g sušeného česneku
+
+---
+
+### Paprikáš
+
+**Složení masa:** cca 20 % hovězí zadní speciálně opracované (plec), 50 % vepřové z plece /
+kýty (ořech), 30 % hřbetní sádlo.
+
+*Koření a přísady na <span class="val-meat">1</span> kg masa:*
+
+- <span class="val-calc" data-base="25.2">18</span> g řeznické soli (Praganda)
+- <span class="val-calc" data-base="10">10</span> g sladké papriky či pálivé
+- <span class="val-calc" data-base="10">10</span> g sladké papriky
+- <span class="val-calc" data-base="1">1</span> g drceného kmínu
+- <span class="val-calc" data-base="0.3">0.3</span> g startovací kultury
+- <span class="val-calc" data-base="3">3</span> g dextrózy
