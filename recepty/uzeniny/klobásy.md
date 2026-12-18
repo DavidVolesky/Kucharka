@@ -141,6 +141,57 @@ document.addEventListener('DOMContentLoaded', calculateSausages);
 
 ---
 
+### Moravská klobása
+
+**Složení masa:** 50 % vepřová plec, 50 % vepřový bok b. k.
+
+*Koření a přísady na <span class="val-meat">1</span> kg masa:*
+
+- <span class="val-calc" data-base="18">18</span> g soli nebo Pragandy
+- <span class="val-calc" data-base="2.2">2.2</span> g pepře
+- <span class="val-calc" data-base="1">1</span> g drceného kmínu
+- <span class="val-calc" data-base="1.5">1.5</span> g sladké papriky
+- <span class="val-calc" data-base="0.2">0.2</span> g mletého zázvoru
+- <span class="val-calc" data-base="0.7">0.7</span> g česneku
+- <span class="val-calc" data-base="100">100</span> ml ledové vody
+
+---
+
+### Horácká klobása
+
+**Složení masa:** cca 26 % hovězí přední, 37 % vepřové libové (plec), 37 % vepřové tučné
+(bok).
+
+*Koření a přísady na <span class="val-meat">1</span> kg masa:*
+
+- <span class="val-calc" data-base="18">18</span> g Pragandy (předsolení masa na 2 %)
+- <span class="val-calc" data-base="2">2</span> g mletého pepře
+- <span class="val-calc" data-base="7.5">7.5</span> g sladké papriky
+- <span class="val-calc" data-base="2">2</span> g pálivé papriky
+- <span class="val-calc" data-base="0.5">0.5</span> g mletého zázvoru
+- <span class="val-calc" data-base="0.2">0.2</span> g kardamomu
+- <span class="val-calc" data-base="0.7">0.7</span> g česneku
+- <span class="val-calc" data-base="100">100</span> g ledu
+
+---
+
+### Spišská klobása
+
+**Složení masa:** cca 24 % hovězí zadní ořez, 15 % hovězí přední ořez, 14 % vepřové
+libové, 47 % vepřové tučné. Plní se do tenkých vepřových střev.
+
+*Koření a přísady na <span class="val-meat">1</span> kg masa:*
+
+- <span class="val-calc" data-base="18">18</span> g Pragandy (předsolení masa na 2 %)
+- <span class="val-calc" data-base="2">2</span> g mletého pepře
+- <span class="val-calc" data-base="2.3">2.3</span> g sladké papriky
+- <span class="val-calc" data-base="0.2">0.2</span> g koriandru
+- <span class="val-calc" data-base="0.5">0.5</span> g česneku
+- <span class="val-calc" data-base="1">1</span> g cukru
+- <span class="val-calc" data-base="100">100</span> g ledu / vody
+
+---
+
 ## 2. Fermentované klobásy
 
 ### Čabajka
@@ -176,7 +227,8 @@ vysychat** v chladu.
 - <span class="val-calc" data-base="10">10</span> g pálivé uzené papriky
 - <span class="val-calc" data-base="4">4</span> g pepře
 - <span class="val-calc" data-base="4">4</span> g granulovaného česneku
-- <span class="val-calc" data-base="3">3</span> g dextrózy
+- <span class="val-calc" data-base="3">3</span> g dextrózy 
+- <span class="val-calc" data-base="0.2">0.2</span> g startovací kultury (nebo dle návodu + trocha vody na rozpuštění)
 
 ---
 
@@ -209,9 +261,9 @@ vysychat** v chladu.
   smetany) NEBO (<span class="val-calc" data-base="90">90</span> ml vína + <span class="val-calc" data-base="140">
   140</span> ml mléka)
 - **Koření:** <span class="val-calc" data-base="3">3</span> g hotové směsi NEBO (<span class="val-calc" data-base="1">
-  1</span> g bílý
-  pepř, <span class="val-calc" data-base="1">1</span> g muškátový oříšek, <span class="val-calc" data-base="0.5">
-  0.5</span> g citronová kůra a <span class="val-calc" data-base="0.5">0.5</span> g mletý hřebíček)
+  1</span> g bílý pepř, <span class="val-calc" data-base="1">1</span> g muškátový
+  oříšek, <span class="val-calc" data-base="0.5">0.5</span> g citronová kůra a <span class="val-calc" data-base="0.5">
+  0.5</span> g mletý hřebíček)
 
 ---
 
