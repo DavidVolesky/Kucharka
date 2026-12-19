@@ -121,7 +121,7 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 * Chmel Fuggles (6%): 10 g
 * Chmel Willamette (5.8%): 10 g
 * Kvasinky: Mangrove Jack's Bohemian Lager Yeast
-* **OG:** X + X (priming sugar)
+* **OG:** 1.046 + X (priming sugar)
 * **FG:** X
 * **IBU:** 43
 * **EBC:** 11.6
@@ -142,6 +142,10 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 5. **Zchlazení a zakvašení:** Co nejrychleji zchladit na 10 °C, případně doředit převařenou a zchlazenou vodou či ledem
    na cílových 20 litrů. Přelít přes jemné sítko (nebo si dát chmel do sáčku) do fermentoru a zasypat kvasnicemi.
 6. **Kvašení:** Spodní, při 10 °C.
+
+**Časová osa:**
+
+* **19.12.2026:** Primární fáze.
 
 ---
 
