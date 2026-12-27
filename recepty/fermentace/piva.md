@@ -41,7 +41,7 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 
 ---
 
-## #2 Stout 10° - Černá Vrba
+## #2 American Stout 10° - Černá Vrba
 
 *Vyrobeno ze setu z eshopu piovotéka.*
 
@@ -55,9 +55,10 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 * Kvasinky: SafAle S-04 6g
 * **OG:** 1.042 + 1.002 (priming sugar)
 * **FG:** 1.018 (3,43% alkoholu, tudíž 10tka)
-* **IBU: 50**
+* **ABV: 3,43%**, tudíž 10tka
+* **IBU: 48**
 * **EBC: 47.5**
-* **BU/GU: 1.19**
+* **BU/GU: 1.16**
 * Objem ve fermentroru 15 L
 
 **Postup**
@@ -123,6 +124,7 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 * Kvasinky: Mangrove Jack's Bohemian Lager Yeast
 * **OG:** 1.046 + X (priming sugar)
 * **FG:** X
+* **ABV:** X
 * **IBU:** 43
 * **EBC:** 11.6
 * **BU/GU:** 0.77
@@ -149,7 +151,7 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 
 ---
 
-## #4 Stout 12° - Černá Vrba
+## #4 Irish Extra Stout - Černá Vrba
 
 *Vyrobeno ze setu z eshopu Pivotéka. Znova a lépe.*
 
@@ -161,17 +163,18 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 * Chmel Fuggles (6%): 15 g
 * Chmel Willamette (5.8%): 10 g
 * Kvasinky: SafAle S-04 6 g
-* **OG:** X + 1.002 (priming sugar)
+* **OG:** 1.048 + 1.002 (priming sugar)
 * **FG:** X
-* **IBU:** 32
-* **EBC:** 55
-* **BU/GU:** 0.67
-* **Objem ve fermentoru:** 12 l
+* **ABV:** X
+* **IBU:** 36
+* **EBC:** 61.5
+* **BU/GU:** X
+* **Objem ve fermentoru:** 10 l
 
 **Postup:**
 
-1. **Příprava:** Na dno 20l hrnce vložit nerezovou mřížku, přes okraj natáhnout a upevnit nylonový pytel. Vodu (15 l)
-   ohřát na 68 °C.
+1. **Příprava:** Na dno 20l hrnce vložit nerezovou mřížku, přes okraj natáhnout a upevnit nylonový pytel. Vodu (10 l)
+   ohřát na 70 °C.
 2. **Hlavní rmutování (64 °C / 60 min):** Vsypat slad, dobře promíchat a držet 64 °C po dobu 60 minut (při případném
    přihřívání vždy míchat, hrnec ideálně zaizolovat).
 3. **Scezování a vyslazování:** Vytáhnout vak s mlátem nad hrnec, nechat vykapat a prolít 1 l horké vody (~75–78 °C),
@@ -179,5 +182,13 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 4. **Chmelovar (60 min):** Přivést sladinu k mírnému varu (bez pokličky), vsypat chmel Fuggles (15 g) a Willamette (10
    g) a vařit 60 minut.
 5. **Zchlazení a zakvašení:** Co nejrychleji zchladit na 18–22 °C, případně doředit převařenou a zchlazenou vodou či
-   ledem na cílových 12 litrů. Přelít přes jemné sítko (nebo si dát chmel do sáčku) do fermentoru a zasypat kvasnicemi.
+   ledem na cílových 10 litrů. Přelít přes jemné sítko (nebo si dát chmel do sáčku) do fermentoru a zasypat kvasnicemi.
 6. **Kvašení:** Svrchní, při pokojové teplotě.
+
+**Časová osa:**
+
+* **27.12.2026:** Primární fáze.
+
+**Poznámky:**
+
+* Podle všeho vypadá, že je Brewhouse Efficiency imlikuje 60% u předchozích receptů to bylo víc, divný.
