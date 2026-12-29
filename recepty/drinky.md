@@ -159,11 +159,11 @@ která klesne na dno a vytvoří efekt vycházejícího slunce.
 
 ## Cuba Libre (preferovaná verze)
 
-* **<span class="unit-ml" data-ml="30">30 ml</span>** bílý kubánský rum
+* **<span class="unit-ml" data-ml="50">50 ml</span>** bílý kubánský rum (ideálně Havana Club Anejo 3 Anos)
 * **<span class="unit-ml" data-ml="120">120 ml</span>** Royal Crown Cola, Coca-Cola
 * pár kapek šťávy z citronu nebo limetky
 
-**Postup:** Vše smíchat ve sklenici (**<span class="unit-ml" data-ml="200">200 ml</span>**) s ledem.
+**Postup:** Vše smíchat ve sklenici (highball) s ledem.
 
 ---
 
