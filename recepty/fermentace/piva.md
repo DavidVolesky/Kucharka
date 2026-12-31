@@ -163,7 +163,8 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 * Chmel Fuggles (6%): 15 g
 * Chmel Willamette (5.8%): 10 g
 * Kvasinky: SafAle S-04 6 g
-* **OG:** 1.048 + 1.002 (priming sugar)
+* Cukr 350 g (během fermentace)
+* **OG:** 1.048 OG + 1.012 (cukr při fermentaci) + 1.002 (priming sugar)
 * **FG:** X
 * **ABV:** X
 * **IBU:** 36
@@ -188,6 +189,8 @@ Poznámky k experimentům s pivem a zázvorovými speciály.
 **Časová osa:**
 
 * **27.12.2026:** Primární fáze.
+* **31.12.2026:** FG 1.014 tedy ABV je 4.5%, to je na Irish Extra málo, přidáno tedy 350g cukru rozpuštěno v troše horké
+  vody. Výsledek by měl být 6% ABV + priming sugar.
 
 **Poznámky:**
 
